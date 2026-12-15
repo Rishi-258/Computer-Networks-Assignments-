@@ -1,0 +1,57 @@
+{
+    "cl1": {
+        "salt": "8879b980a6422f5fd28862f0362cafcf",
+        "hash": "dcfe4ba2c110e570f62da428e78a666b731759abf68cd2102c70f5d13e774c3f",
+        "iterations": 310000
+    },
+    "cl2": {
+        "salt": "d418fc6d76838289e29179aa8fd0e237",
+        "hash": "0898bc92ae86a95d19289135ac40f81e8258db40a9ccc2a4a96d94cf1d60f2d8",
+        "iterations": 310000
+    },
+    "cl3": {
+        "salt": "0d841c218637c528d8ec85c5ec7965de",
+        "hash": "a5c92d0980e6f6d1a9052989a802c6a132a22db04c6de6351a66087fbb1a0661",
+        "iterations": 310000
+    },
+    "cl4": {
+        "salt": "ee97eaec4ecdd7415558b5b2576d8eb9",
+        "hash": "4f5938f91815065c71de29e68660c673dea11a35597dc8ccbdbbc08a3d117d09",
+        "iterations": 310000
+    },
+    "cl5": {
+        "salt": "3c453fd082bfcca76da92a2ed99afec4",
+        "hash": "beefe9cfc01939d4ce1e38215653a4ce8f25415e7ce1f9189d82e11f5df47879",
+        "iterations": 310000
+    },
+    "cl6": {
+        "salt": "e73d17b07ca4cdf28fe58379ab2739c2",
+        "hash": "decf5cd7c6c79d529de77fb1f20d9fae5dc1984f5733312147ebadc8ef43b598",
+        "iterations": 310000
+    },
+    "cl7": {
+        "salt": "267e9b16121ad17014a7ba68a500264d",
+        "hash": "5680d39cf48d0ba59a8f600fa7e1292bc63c9d0bcf5c81b49d29ee8b5bd5c998",
+        "iterations": 310000
+    },
+    "cl8": {
+        "salt": "6b38439c11a9a69f9273d447a245ce36",
+        "hash": "a0b672f86a186ef6896b4ec70311ed9cd17a5bd41fd1a5fe46a731dbe833e872",
+        "iterations": 310000
+    },
+    "cl9": {
+        "salt": "52aaeeb4eaee43ec757ecfe47f514451",
+        "hash": "8abf7ea5c383e4dd29e006c20d1818b391ac730e60927f01bf78bfbb4a27f947",
+        "iterations": 310000
+    },
+    "cl10": {
+        "salt": "fcfe1165c1d945938bfa6db7540b05ed",
+        "hash": "99dd7bbf661187248d1060182f88de235513eb7b17e10cec52b371940d9a7fca",
+        "iterations": 310000
+    },
+    "cl11": {
+        "salt": "319e881fbed49a922b9d1fd9ccf544e9",
+        "hash": "5687f31285c0b97d78794b6202bd2f04760bde4a48604f14ce875f78d1ff188f",
+        "iterations": 310000
+    }
+}

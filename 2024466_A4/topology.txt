@@ -1,0 +1,14 @@
+# Link ID Router-1 Router-2 Link-Cost
+1 A B 4
+2 A C 2
+3 B C 1
+4 B D 5
+5 C D 8
+6 C E 10
+7 D E 2
+8 E F 3
+9 F G 2
+10 G H 4
+11 H I 1
+12 I J 3
+13 J A 12
